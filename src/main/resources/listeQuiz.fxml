@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="tn.esprit.controllers.ListeQuizController"
+      prefWidth="800" prefHeight="600"
+      styleClass="root"
+      stylesheets="@/style.css">
+
+    <!-- Titre centré -->
+    <HBox alignment="CENTER">
+        <Label text="📚 Liste des Quiz" styleClass="label-title"/>
+    </HBox>
+
+    <!-- Bouton Ajouter aligné à droite -->
+    <HBox alignment="CENTER_RIGHT" spacing="10" style="-fx-padding: 10 0;">
+        <Button text="➕ Ajouter Quiz" onAction="#naviguerVersAjout" styleClass="button-add"/>
+    </HBox>
+
+    <!-- ScrollPane contenant les quiz -->
+    <ScrollPane fitToWidth="true" hbarPolicy="NEVER" vbarPolicy="AS_NEEDED" styleClass="scroll-area">
+        <VBox fx:id="quizContainer" spacing="15" styleClass="quiz-container"/>
+    </ScrollPane>
+
+</VBox>

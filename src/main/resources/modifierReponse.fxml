@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="tn.esprit.controllers.ModifierReponseController"
+      alignment="CENTER" style="-fx-padding: 20;">
+
+    <Label text="Modifier le contenu de la réponse:" />
+    <TextField fx:id="contenuField" />
+
+    <CheckBox fx:id="estCorrecteCheck" text="Est correcte ?" />
+
+    <Button text="Enregistrer les modifications" onAction="#modifierReponse" />
+
+    <Button text="⬅ Retour à la liste des réponses" onAction="#retourListeReponses"
+            style="-fx-background-color: transparent; -fx-text-fill: #333; -fx-font-weight: bold; -fx-underline: true; -fx-padding: 0 0 10 0;" />
+
+</VBox>

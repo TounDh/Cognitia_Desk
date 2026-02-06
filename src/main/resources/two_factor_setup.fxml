@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="tn.esprit.controllers.TwoFactorSetupController"
+            prefWidth="600" prefHeight="500">
+
+    <VBox alignment="CENTER" spacing="20" layoutX="50" layoutY="30" prefWidth="500">
+        <padding>
+            <Insets top="20" right="20" bottom="20" left="20"/>
+        </padding>
+        
+        <children>
+            <Label text="Configuration de l'authentification à deux facteurs" style="-fx-font-size: 18px; -fx-font-weight: bold;" />
+            
+            <Label text="Scannez ce code QR avec l'application Google Authenticator sur votre téléphone." wrapText="true" textAlignment="CENTER" />
+            
+            <ImageView fx:id="qrCodeImageView" fitWidth="250" fitHeight="250" preserveRatio="true" />
+            
+            <Label text="Ou entrez cette clé manuellement dans l'application :" />
+            
+            <TextField fx:id="secretKeyField" editable="false" style="-fx-alignment: center;" />
+            
+            <Label text="Après avoir configuré l'application, entrez le code à 6 chiffres généré :" />
+            
+            <TextField fx:id="verificationCodeField" promptText="Code à 6 chiffres" style="-fx-alignment: center;" />
+            
+            <HBox spacing="20" alignment="CENTER">
+                <Button text="Vérifier" onAction="#handleVerifyCode" style="-fx-background-color: #4CAF50; -fx-text-fill: white;" />
+                <Button text="Annuler" onAction="#handleCancel" style="-fx-background-color: #f44336; -fx-text-fill: white;" />
+            </HBox>
+            
+            <Label fx:id="messageLabel" textFill="red" visible="false" wrapText="true" textAlignment="CENTER" />
+        </children>
+    </VBox>
+</AnchorPane>

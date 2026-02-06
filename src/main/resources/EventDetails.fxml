@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+
+<!-- Modified by Zakaria - Added ScrollPane for better user experience -->
+<BorderPane styleClass="root-pane" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="tn.esprit.controllers.EventController" stylesheets="@styles.css">
+    <top>
+        <HBox styleClass="header-bar" alignment="CENTER_LEFT" spacing="20">
+            <ImageView fx:id="logoImage" fitWidth="100" fitHeight="100" preserveRatio="true" styleClass="logo-image">
+                <image>
+                    <Image url="@images/cognitia_logo.png"/>
+                </image>
+            </ImageView>
+            <Label text="Cognitia" styleClass="header-label"/>
+            <Button text="Retour à la liste" onAction="#returnToMainView" styleClass="button-back"/>
+        </HBox>
+    </top>
+    <center>
+        <ScrollPane fitToWidth="true" styleClass="content-scroll-pane" pannable="true">
+            <VBox alignment="CENTER" spacing="20" styleClass="content-area">
+                <padding>
+                    <Insets top="20" right="20" bottom="20" left="20"/>
+                </padding>
+                <GridPane fx:id="eventDetails" hgap="10" vgap="10" styleClass="event-details-container"/>
+                <HBox spacing="10" alignment="CENTER">
+                    <Button fx:id="likeButton" text="J'aime" styleClass="like-button" onAction="#likeEvent"/>
+                    <Label fx:id="likeCountLabel" text="0 J'aime" styleClass="like-count"/>
+                    <Button fx:id="dislikeButton" text="Je n'aime pas" styleClass="dislike-button" onAction="#dislikeEvent"/>
+                    <Label fx:id="dislikeCountLabel" text="0 Je n'aime pas" styleClass="dislike-count"/>
+                    <Button fx:id="shareButton" text="Partager sur Facebook" styleClass="share-button" onAction="#shareToFacebook"/>
+                </HBox>
+                <VBox fx:id="commentsPanel" spacing="15" styleClass="comments-panel">
+                    <Label fx:id="commentsLabel" text="Commentaires" styleClass="comments-header"/>
+                    <ListView fx:id="commentsListView" styleClass="comments-list" prefHeight="250" maxHeight="400" VBox.vgrow="ALWAYS"/>
+                    <VBox fx:id="commentForm" spacing="10" styleClass="comment-form">
+                        <Label text="Ajouter un nouveau commentaire" styleClass="comment-form-header"/>
+                        <HBox spacing="10" alignment="CENTER_LEFT">
+                            <Label text="Titre :" styleClass="comment-label" minWidth="70"/>
+                            <TextField fx:id="commentTitleField" styleClass="comment-field" promptText="Entrez le titre du commentaire" HBox.hgrow="ALWAYS"/>
+                        </HBox>
+                        <HBox spacing="10" alignment="CENTER_LEFT" VBox.vgrow="ALWAYS">
+                            <Label text="Contenu :" styleClass="comment-label" minWidth="70"/>
+                            <VBox spacing="5" HBox.hgrow="ALWAYS">
+                                <TextArea fx:id="commentContentArea" styleClass="comment-textarea" promptText="Entrez votre commentaire ici" prefHeight="100" wrapText="true" VBox.vgrow="ALWAYS"/>
+                                <HBox alignment="CENTER_RIGHT" spacing="10">
+                                    <Button text="😊" styleClass="emoji-button" onAction="#insertEmoji"/>
+                                    <Button text="Ajouter Commentaire" styleClass="comment-button" onAction="#addComment"/>
+                                </HBox>
+                            </VBox>
+                        </HBox>
+                    </VBox>
+                </VBox>
+            </VBox>
+        </ScrollPane>
+    </center>
+</BorderPane>

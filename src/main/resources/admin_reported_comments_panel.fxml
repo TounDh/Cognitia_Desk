@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="15" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="tn.esprit.controllers.ReportedCommentsController" stylesheets="@styles.css">
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+    
+    <Label text="Commentaires Signalés" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+    
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Filtre :" style="-fx-font-size: 14px;"/>
+        <ComboBox fx:id="filterComboBox" promptText="Filtrer par statut"/>
+        <Label text="Nombre de signalements :" style="-fx-font-size: 14px;"/>
+        <Label fx:id="reportCountLabel" text="0" style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+    </HBox>
+    
+    <ListView fx:id="reportedCommentsListView" VBox.vgrow="ALWAYS" styleClass="reported-comments-list"/>
+</VBox>

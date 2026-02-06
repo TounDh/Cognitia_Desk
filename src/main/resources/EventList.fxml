@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.collections.FXCollections?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import java.lang.String?>
+
+<StackPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="tn.esprit.controllers.EventListController">
+    <!-- Contenu principal -->
+    <BorderPane fx:id="root" styleClass="root-pane" stylesheets="@styles.css">
+        <top>
+            <HBox fx:id="headerBar" styleClass="header-bar" alignment="CENTER_LEFT" spacing="20">
+                <Label fx:id="appTitle" text="Cognitia" styleClass="header-label"/>
+                <Button fx:id="backButton" text="Retour à la Liste Principale" styleClass="button" visible="false" onAction="#showMainView"/>
+                <Button fx:id="logoutButton" text="Déconnexion" styleClass="logout-button" onAction="#handleLogout"/>
+            </HBox>
+        </top>
+        <center>
+            <!-- Contenu principal -->
+            <VBox fx:id="contentArea" styleClass="content-area" spacing="20">
+                <HBox spacing="10" alignment="CENTER">
+                    <TextField fx:id="searchField" promptText="Rechercher par titre..." onKeyReleased="#filterEvents" styleClass="search-field"/>
+                    <ComboBox fx:id="sortComboBox" promptText="Trier par..." styleClass="sort-combo">
+                        <items>
+                            <FXCollections fx:factory="observableArrayList">
+                                <String fx:value="Date (Plus récent d'abord)"/>
+                                <String fx:value="Date (Plus ancien d'abord)"/>
+                                <String fx:value="Titre (A-Z)"/>
+                                <String fx:value="Titre (Z-A)"/>
+                            </FXCollections>
+                        </items>
+                    </ComboBox>
+                    <Button fx:id="btnEvent" text="Créer un Nouvel Événement" styleClass="button" onAction="#createNewEvent"/>
+                    <Button text="Rafraîchir" onAction="#refreshEvents" styleClass="button"/>
+                </HBox>
+                <Label fx:id="eventsLabel" text="Liste des Événements" styleClass="header-label"/>
+                <ScrollPane fitToWidth="true" styleClass="scroll-pane" VBox.vgrow="ALWAYS">
+                    <VBox fx:id="eventContainer" spacing="20" styleClass="event-container" alignment="CENTER"/>
+                </ScrollPane>
+            </VBox>
+        </center>
+    </BorderPane>
+
+    <!-- Chatbot Popup (style Messenger) flottant au-dessus de l'interface -->
+    <AnchorPane pickOnBounds="false" mouseTransparent="false">
+        <StackPane fx:id="chatbotPopup" styleClass="chatbot-popup" AnchorPane.bottomAnchor="20.0" AnchorPane.rightAnchor="20.0" pickOnBounds="true" mouseTransparent="false">
+            <!-- Bouton pour ouvrir/fermer le chatbot -->
+            <Button fx:id="chatToggleButton" text="Assistant IA" styleClass="chat-toggle-button" onAction="#toggleChatbot" visible="true" StackPane.alignment="BOTTOM_RIGHT" pickOnBounds="true" mouseTransparent="false"/>
+
+            <!-- Contenu du chatbot -->
+            <VBox fx:id="chatbotContainer" styleClass="chatbot-container" spacing="10" visible="false">
+                <!-- En-tête du chatbot -->
+                <HBox alignment="CENTER_LEFT" spacing="10" styleClass="chatbot-header-container">
+                    <Label text="A" styleClass="bot-avatar" minWidth="32" minHeight="32" alignment="CENTER" style="-fx-font-size: 16px; -fx-text-fill: white;"/>
+                    <Label text="Assistant IA" styleClass="chatbot-header" HBox.hgrow="ALWAYS"/>
+                    <Button fx:id="chatCloseButton" styleClass="chat-close-button" onAction="#toggleChatbot" text="×"/>
+                </HBox>
+
+                <!-- Zone de messages -->
+                <ScrollPane fx:id="chatScrollPane" fitToWidth="true" styleClass="chat-scroll-pane" prefHeight="300" VBox.vgrow="ALWAYS">
+                    <VBox fx:id="chatMessagesContainer" spacing="15" styleClass="chat-messages-container"/>
+                </ScrollPane>
+
+                <!-- Zone de saisie -->
+                <HBox styleClass="chat-input-container">
+                    <TextField fx:id="chatInputField" promptText="Posez votre question ici..." styleClass="chat-input-field" HBox.hgrow="ALWAYS" onAction="#sendChatMessage"/>
+                    <Button onAction="#sendChatMessage" styleClass="chat-send-button">
+                        <graphic>
+                            <ImageView fitWidth="20" fitHeight="20" preserveRatio="true">
+                                <Image url="@images/send_icon.png"/>
+                            </ImageView>
+                        </graphic>
+                    </Button>
+                </HBox>
+            </VBox>
+        </StackPane>
+    </AnchorPane>
+</StackPane>

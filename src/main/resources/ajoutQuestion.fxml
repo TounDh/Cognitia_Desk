@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="tn.esprit.controllers.AjoutQuestionController"
+            prefWidth="800" prefHeight="600"
+            style="-fx-background-color: #f4f6f7;">
+
+    <!-- TOP -->
+    <top>
+        <VBox spacing="15" style="-fx-padding: 20; -fx-background-color: white; -fx-border-color: #dfe6e9; -fx-border-width: 0 0 1 0;">
+            <Button text="⬅ Retour à la liste"
+                    onAction="#retourALaListe"
+                    style="-fx-background-color: transparent; -fx-text-fill: #333; -fx-font-weight: bold; -fx-underline: true; -fx-padding: 0 0 10 0;" />
+            <Label text="➕ Nouvelle Question"
+                   style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" />
+        </VBox>
+    </top>
+
+    <!-- CENTER : Formulaire -->
+    <center>
+        <VBox spacing="20" style="-fx-padding: 30 50;">
+
+            <!-- Informations de base -->
+            <GridPane hgap="10" vgap="15">
+                <Label text="Contenu :" GridPane.rowIndex="0" GridPane.columnIndex="0"
+                       style="-fx-font-weight: bold; -fx-font-size: 14px;" />
+                <TextArea fx:id="contenuField"
+                          promptText="Entrez la question ici"
+                          GridPane.rowIndex="0" GridPane.columnIndex="1"
+                          wrapText="true" prefRowCount="3"
+                          style="-fx-pref-width: 500; -fx-background-radius: 6;" />
+
+                <Label text="ID Quiz :" GridPane.rowIndex="1" GridPane.columnIndex="0"
+                       style="-fx-font-weight: bold; -fx-font-size: 14px;" />
+                <TextField fx:id="quizIdField"
+                           promptText="ID du quiz"
+                           GridPane.rowIndex="1" GridPane.columnIndex="1"
+                           style="-fx-background-radius: 6;" />
+            </GridPane>
+
+            <!-- Réponses -->
+            <VBox spacing="10">
+                <Label text="Réponses :"
+                       style="-fx-font-weight: bold; -fx-font-size: 16px;" />
+
+                <ListView fx:id="reponsesList"
+                          style="-fx-font-size: 14px; -fx-border-color: #ccc; -fx-background-radius: 5;"
+                          prefHeight="150" />
+
+                <HBox spacing="10">
+                    <TextField fx:id="nouvelleReponseField"
+                               promptText="Nouvelle réponse"
+                               style="-fx-pref-width: 300; -fx-background-radius: 6;" />
+                    <CheckBox fx:id="correcteCheckBox" text="Correcte ?" />
+                    <Button text="Ajouter"
+                            onAction="#ajouterReponse"
+                            style="-fx-background-color: #2ecc71; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 6;" />
+                </HBox>
+            </VBox>
+        </VBox>
+    </center>
+
+    <!-- BOTTOM : Enregistrer -->
+    <bottom>
+        <HBox alignment="CENTER" style="-fx-padding: 20;">
+            <Button text="💾 Enregistrer la Question"
+                    onAction="#ajouterQuestion"
+                    style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 10; -fx-padding: 10 20;" />
+        </HBox>
+    </bottom>
+</BorderPane>

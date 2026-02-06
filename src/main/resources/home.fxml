@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="tn.esprit.controllers.Home"
+            prefHeight="600.0" prefWidth="800.0">
+
+    <top>
+        <HBox style="-fx-background-color: #2c3e50; -fx-padding: 10;" alignment="CENTER_RIGHT" spacing="10">
+            <Label fx:id="userInfoLabel" text="Bienvenue, " style="-fx-text-fill: white; -fx-font-size: 14; -fx-font-weight: bold;"/>
+            <Button text="Mon Profil" onAction="#handleEditProfile" style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold;"/>
+            <Button text="Déconnexion" onAction="#handleLogout" style="-fx-background-color: #e74c3c; -fx-text-fill: white; -fx-font-weight: bold;"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox alignment="CENTER" spacing="20">
+            <Label text="Bienvenue dans l'application Formini" style="-fx-font-size: 24; -fx-font-weight: bold;"/>
+            <Label text="Votre plateforme de formation en ligne" style="-fx-font-size: 16;"/>
+        </VBox>
+    </center>
+
+</BorderPane>

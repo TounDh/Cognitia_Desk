@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="tn.esprit.controllers.ModifierQuestionController"
+      prefWidth="800" prefHeight="600"
+      style="-fx-background-color: #f9f9f9;">
+
+    <Button text="⬅ Retour" onAction="#handleRetour"
+            style="-fx-background-color: transparent; -fx-text-fill: #333; -fx-font-weight: bold; -fx-underline: true; -fx-padding: 0 0 10 0;"/>
+
+    <Label text="✏️ Modifier Question" style="-fx-font-size: 20; -fx-font-weight: bold;"/>
+
+    <GridPane hgap="10" vgap="10">
+        <Label text="Contenu:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextArea fx:id="contenuField" GridPane.rowIndex="0" GridPane.columnIndex="1"
+                  wrapText="true" prefRowCount="3"/>
+
+        <Label text="ID Quiz:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="quizIdField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+    </GridPane>
+
+
+
+    <Button text="Enregistrer" onAction="#modifierQuestion"/>
+</VBox>

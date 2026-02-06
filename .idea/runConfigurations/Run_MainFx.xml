@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Run MainFx" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="tn.esprit.test.MainFx" />
+    <module name="java_pi" />
+    <option name="VM_PARAMETERS" value="--module-path &quot;${PATH_TO_FX}&quot; --add-modules javafx.controls,javafx.fxml" />
+    <extension name="coverage">
+      <pattern>
+        <option name="PATTERN" value="tn.esprit.test.*" />
+        <option name="ENABLED" value="true" />
+      </pattern>
+    </extension>
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

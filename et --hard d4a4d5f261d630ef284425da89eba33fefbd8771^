@@ -1,0 +1,36 @@
+[33mcommit f171d930e5e2b4dc173ef5287dc232d45006fb04[m[33m ([m[1;36mHEAD -> [m[1;32moussema[m[33m)[m
+Author: Oussema Riahi <151629905+Oussema-Riahi@users.noreply.github.com>
+Date:   Wed Apr 16 19:41:13 2025 +0100
+
+    Sauvegarde des fichiers non suivis avant merge
+
+[33mcommit d4a4d5f261d630ef284425da89eba33fefbd8771[m
+Author: Oussema Riahi <151629905+Oussema-Riahi@users.noreply.github.com>
+Date:   Wed Apr 16 19:33:01 2025 +0100
+
+    merge with aroussiIntegration
+
+[33mcommit 65fcbe20fdde93d921c727403e95ef218a096243[m[33m ([m[1;31morigin/oussema[m[33m, [m[1;32mmain[m[33m)[m
+Author: Oussema Riahi <151629905+Oussema-Riahi@users.noreply.github.com>
+Date:   Wed Apr 16 03:35:01 2025 +0100
+
+    Crud User
+
+[33mcommit 03e008256c2079c7bcde7df8ca58fc39c42178a7[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Merge: 8861b69 0147144
+Author: Yassine BenFraj <yassinebenfraj9@gmail.com>
+Date:   Mon Apr 14 15:34:05 2025 +0200
+
+    Merge branch 'main' of https://github.com/YassineBenFraj/JavaFX-PIDEV
+
+[33mcommit 014714420443c570c5abf88017f8a5984bbbcc4b[m[33m ([m[1;31morigin/zakaria[m[33m)[m
+Author: Yassine Ben Fraj <151536796+YassineBenFraj@users.noreply.github.com>
+Date:   Mon Apr 14 15:48:44 2025 +0200
+
+    Initial commit
+
+[33mcommit 8861b698afd26581d823a20e00123d6b97e042f9[m
+Author: Yassine BenFraj <yassinebenfraj9@gmail.com>
+Date:   Mon Apr 14 14:58:51 2025 +0200
+
+    Premier commit

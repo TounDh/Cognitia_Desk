@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="tn.esprit.controllers.ListeQuestionController"
+      prefWidth="800" prefHeight="600"
+      styleClass="root"
+      stylesheets="@/style.css">
+
+    <!-- Barre supérieure avec bouton retour -->
+    <HBox alignment="CENTER_LEFT" spacing="20" style="-fx-padding: 10 0;">
+        <Button text="⬅ Retour aux Quiz" onAction="#retourALaListeQuiz" style="-fx-background-color: transparent; -fx-text-fill: #333; -fx-font-weight: bold; -fx-underline: true; -fx-padding: 0 0 10 0;"/>
+    </HBox>
+
+    <!-- Titre centré -->
+    <HBox alignment="CENTER">
+        <Label text="📝 Liste des Questions" styleClass="label-title"/>
+    </HBox>
+
+    <!-- Bouton Ajouter aligné à droite -->
+    <HBox alignment="CENTER_RIGHT" spacing="10" style="-fx-padding: 10 0;">
+        <Button text="➕ Ajouter Question" onAction="#naviguerVersAjout" styleClass="button-add"/>
+    </HBox>
+
+    <!-- ScrollPane contenant les questions -->
+    <ScrollPane fitToWidth="true" hbarPolicy="NEVER" vbarPolicy="AS_NEEDED" styleClass="scroll-area">
+        <VBox fx:id="questionsContainer" spacing="15" styleClass="quiz-container"/>
+    </ScrollPane>
+
+</VBox>

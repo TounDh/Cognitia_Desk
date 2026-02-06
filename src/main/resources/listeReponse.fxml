@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="tn.esprit.controllers.ListeReponseController"
+      prefWidth="800" prefHeight="600"
+      style="-fx-background-color: #f4f6f7; -fx-padding: 20;">
+
+    <!-- Retour + Titre -->
+    <VBox spacing="10">
+        <Button text="⬅ Retour aux Questions"
+                onAction="#retourAuxQuestions"
+                style="-fx-background-color: transparent; -fx-text-fill: #333; -fx-font-weight: bold; -fx-underline: true;"/>
+
+        <Label fx:id="questionLabel"
+               style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" />
+
+        <Label text="📋 Liste des Réponses"
+               style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #34495e;" />
+    </VBox>
+
+    <!-- Ajouter -->
+    <HBox alignment="CENTER_RIGHT" style="-fx-padding: 10 0;">
+        <Button text="➕ Ajouter Réponse" onAction="#ajouterReponse"
+                style="-fx-background-color: #2ecc71; -fx-text-fill: white; -fx-font-weight: bold;"/>
+    </HBox>
+
+    <!-- Liste des réponses -->
+    <Label text="Réponses:"
+           style="-fx-font-weight: bold; -fx-font-size: 16px;" />
+
+    <ListView fx:id="reponsesList"
+              style="-fx-font-size: 14px; -fx-border-color: #ccc;"
+              prefHeight="300" />
+
+</VBox>

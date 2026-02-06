@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="tn.esprit.controllers.AfficherReponseController"
+      prefWidth="600" prefHeight="400"
+      style="-fx-background-color: #f9f9f9;">
+
+    <Button text="Retour" onAction="#handleRetour"
+            style="-fx-background-color: #7f8c8d; -fx-text-fill: white;"/>
+
+    <Label text="Réponses de la Question" style="-fx-font-size: 20; -fx-font-weight: bold;"/>
+
+    <ListView fx:id="reponsesList" prefHeight="300" />
+
+</VBox>

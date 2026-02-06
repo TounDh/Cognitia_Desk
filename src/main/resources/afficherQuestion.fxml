@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="tn.esprit.controllers.AfficherQuestionController"
+            prefWidth="800" prefHeight="600"
+            style="-fx-background-color: #f4f6f7;">
+
+    <!-- TOP: Retour + Titre -->
+    <top>
+        <VBox spacing="10" style="-fx-padding: 20;">
+            <Button text="⬅ Retour à la liste"
+                    onAction="#handleRetour"
+                    style="-fx-background-color: transparent; -fx-text-fill: #333; -fx-font-weight: bold; -fx-underline: true; -fx-padding: 0 0 10 0;" />
+            <Label fx:id="titreLabel"
+                   style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" />
+        </VBox>
+    </top>
+
+    <!-- CENTER: Contenu de la question + réponses -->
+    <center>
+        <VBox spacing="20" style="-fx-padding: 20;">
+            <!-- Contenu de la question -->
+            <GridPane hgap="10" vgap="10">
+                <Label text="Contenu:" GridPane.rowIndex="0" GridPane.columnIndex="0"
+                       style="-fx-font-weight: bold;" />
+                <TextArea fx:id="contenuField"
+                          GridPane.rowIndex="0" GridPane.columnIndex="1"
+                          wrapText="true" editable="false" prefRowCount="3"
+                          style="-fx-font-size: 14px; -fx-pref-width: 500;" />
+            </GridPane>
+
+            <!-- Liste des réponses -->
+            <Label text="Réponses:"
+                   style="-fx-font-weight: bold; -fx-font-size: 16px;" />
+            <ListView fx:id="reponsesList"
+                      style="-fx-font-size: 14px; -fx-border-color: #ccc;"
+                      prefHeight="200" />
+        </VBox>
+    </center>
+
+    <!-- BOTTOM: Bouton modifier -->
+    <bottom>
+        <HBox alignment="CENTER" style="-fx-padding: 20;">
+            <Button text="✏️ Modifier cette question"
+                    onAction="#handleModifier"
+                    style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold;" />
+        </HBox>
+    </bottom>
+</BorderPane>

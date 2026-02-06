@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.collections.FXCollections?>
+<?import java.lang.String?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+
+<BorderPane fx:id="root" styleClass="root-pane" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="tn.esprit.controllers.AdminEventListController" stylesheets="@styles.css">
+    <top>
+        <HBox fx:id="headerBar" styleClass="header-bar" alignment="CENTER_LEFT" spacing="20">
+            <ImageView fx:id="logoImage" fitWidth="100" fitHeight="100" preserveRatio="true" styleClass="logo-image">
+                <image>
+                    <Image url="@images/cognitia_logo.png"/>
+                </image>
+            </ImageView>
+            <Label fx:id="appTitle" text="Gestion des Événements" styleClass="header-label"/>
+            <Button fx:id="backButton" text="Retour au Tableau de Bord" styleClass="button" visible="true" onAction="#handleBackToDashboard"/>
+        </HBox>
+    </top>
+    <center>
+        <VBox fx:id="contentArea" styleClass="content-area" spacing="20">
+            <HBox spacing="10" alignment="CENTER">
+                <TextField fx:id="searchField" promptText="Rechercher par titre..." onKeyReleased="#filterEvents" styleClass="search-field"/>
+                <ComboBox fx:id="sortComboBox" promptText="Trier par..." styleClass="sort-combo">
+                    <items>
+                        <FXCollections fx:factory="observableArrayList">
+                            <String fx:value="Date (Plus récent d'abord)"/>
+                            <String fx:value="Date (Plus ancien d'abord)"/>
+                            <String fx:value="Titre (A-Z)"/>
+                            <String fx:value="Titre (Z-A)"/>
+                        </FXCollections>
+                    </items>
+                </ComboBox>
+                <Button fx:id="btnEvent" text="Créer un Nouvel Événement" styleClass="button" onAction="#createNewEvent"/>
+                <Button text="Rafraîchir" onAction="#refreshEvents" styleClass="button"/>
+            </HBox>
+            <Label fx:id="eventsLabel" text="Liste des Événements" styleClass="header-label"/>
+            <ScrollPane fitToWidth="true" styleClass="scroll-pane">
+                <VBox fx:id="eventContainer" spacing="20" styleClass="event-container" alignment="CENTER"/>
+            </ScrollPane>
+        </VBox>
+    </center>
+</BorderPane>

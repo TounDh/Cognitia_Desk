@@ -1,0 +1,715 @@
+.root {
+    -fx-background-color: #f4f6f7;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+/* Boutons */
+.button {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 10 20;
+}
+.button:hover {
+    -fx-background-color: #2980b9;
+}
+
+/* Champs texte */
+.text-field, .text-area {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #ccc;
+}
+
+/* Liste des réponses */
+.list-view {
+    -fx-border-color: #ccc;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+
+/* Titres */
+.label-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+/* Sous-titres */
+.label-subtitle {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+/* Labels normaux */
+.label-bold {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+}
+
+/* Barre du haut contenant le titre et le bouton */
+.top-bar {
+    -fx-padding: 20;
+    -fx-background-color: transparent;
+    -fx-alignment: center_right;
+}
+
+/* Bouton d'ajout de quiz */
+.button-add {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 8 16;
+}
+.button-add:hover {
+    -fx-background-color: #219150;
+}
+
+/* Zone scrollable */
+.scroll-area {
+    -fx-padding: 10;
+}
+
+/* Conteneur des quiz */
+.quiz-container {
+    -fx-padding: 20;
+    -fx-spacing: 20;
+}
+
+/* Carte individuelle de quiz */
+.quiz-card {
+    -fx-background-color: white;
+    -fx-padding: 20;
+    -fx-border-color: #ddd;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 10, 0, 0, 4);
+}
+
+/* Titre de quiz */
+.quiz-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #34495e;
+}
+
+/* Boutons modifier / supprimer dans les quiz */
+.button-edit {
+    -fx-background-color: #f39c12;
+}
+.button-edit:hover {
+    -fx-background-color: #e67e22;
+}
+.button-delete {
+    -fx-background-color: #e74c3c;
+}
+.button-delete:hover {
+    -fx-background-color: #c0392b;
+}
+
+.button-add {
+    -fx-background-color: #2ecc71;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 8 20;
+}
+.button-add:hover {
+    -fx-background-color: #27ae60;
+}
+
+.button-secondary {
+    -fx-background-color: #7f8c8d;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 8 20;
+}
+.button-secondary:hover {
+    -fx-background-color: #636e72;
+}
+
+.scroll-area {
+    -fx-padding: 10 0 0 0;
+    -fx-background: transparent;
+}
+
+.quiz-container {
+    -fx-padding: 5;
+}
+
+/* Conteneur général */
+.form-container {
+    -fx-background-color: #f4f6f7;
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-padding: 30;
+}
+
+/* Sections et boutons */
+.top-bar, .bottom-bar {
+    -fx-padding: 20;
+}
+
+.button-back {
+    -fx-background-color: transparent;
+    -fx-text-fill: #3498db;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-underline: true;
+}
+
+.title-label {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333;
+}
+
+.form-box {
+    -fx-background-color: white;
+    -fx-padding: 30;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 4);
+}
+
+.form-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.form-input {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #ddd;
+    -fx-padding: 10px;
+}
+
+.button-submit {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 8 16;
+    -fx-font-size: 14px;
+}
+
+.button-submit:hover {
+    -fx-background-color: #45a049;
+}
+
+.checkbox {
+    -fx-font-size: 14px;
+}
+
+.list-view {
+    -fx-border-color: #ccc;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+
+.bottom-bar {
+    -fx-padding: 20;
+}
+
+.button-back:hover {
+    -fx-text-fill: #2980b9;
+}
+
+/* Style général pour les réponses */
+.reponse-box {
+    -fx-padding: 10;
+    -fx-background-color: #f0f0f0;
+    -fx-background-radius: 10;
+    -fx-margin-bottom: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 2);
+    -fx-alignment: center-left;
+}
+
+/* Label de réponse */
+.reponse-label {
+    -fx-font-size: 16px;
+    -fx-text-fill: #2c3e50;
+    -fx-font-weight: bold;
+}
+
+/* Indicateur correct */
+.reponse-correct {
+    -fx-font-size: 16px;
+    -fx-text-fill: #27ae60;
+    -fx-font-weight: bold;
+}
+
+/* Boutons Modifier et Supprimer */
+.button-modifier {
+    -fx-background-color: #2980b9;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-border-radius: 5;
+    -fx-padding: 5 10;
+}
+
+.button-supprimer {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-border-radius: 5;
+    -fx-padding: 5 10;
+}
+
+.root {
+    -fx-padding: 20;
+    -fx-spacing: 20;
+    -fx-background-color: #f9f9f9;
+}
+
+.label-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+.label-bold {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #34495e;
+}
+
+.button-add {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 8 16;
+    -fx-background-radius: 5;
+}
+
+.scroll-area {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.quiz-container {
+    -fx-padding: 10;
+}
+/* Root styling for the entire application - Modified by Zakaria */
+.root {
+    -fx-background-color: #f0f4f8;
+    -fx-font-family: "Segoe UI";
+    -fx-padding: 20px;
+}
+
+/* Header styling */
+.header-bar {
+    -fx-background-color: linear-gradient(to right, #2c3e50, #34495e);
+    -fx-padding: 20px;
+    -fx-background-radius: 8px 8px 0 0;
+    -fx-min-height: 100px;
+    -fx-alignment: center;
+}
+
+.header-label {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+/* Content area styling */
+.content-scroll-pane {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+
+.content-scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.content-scroll-pane .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-background-radius: 0;
+}
+
+.content-scroll-pane .scroll-bar:vertical .thumb {
+    -fx-background-color: #3498db;
+    -fx-background-radius: 5px;
+}
+
+.content-scroll-pane .scroll-bar:vertical .track {
+    -fx-background-color: #f0f0f0;
+    -fx-background-radius: 0;
+}
+
+.content-area {
+    -fx-padding: 20px;
+    -fx-background-color: #f5f5f5;
+    -fx-background-radius: 0 0 8px 8px;
+    -fx-min-width: 800px;
+}
+
+.event-container {
+    -fx-alignment: center;
+    -fx-padding: 20px 0;
+    -fx-spacing: 20px;
+}
+
+/* Event card styling */
+.event-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 15px;
+    -fx-padding: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 15, 0, 0, 5);
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 15px;
+    -fx-min-height: 180px;
+    -fx-max-width: 800px;
+    -fx-alignment: center-left;
+}
+
+.event-card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 20, 0, 0, 8);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+    -fx-cursor: hand;
+}
+
+.event-image {
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+    -fx-background-color: #f5f5f5;
+}
+
+.event-details-box {
+    -fx-padding: 10px 0;
+}
+
+.event-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+.event-details {
+    -fx-font-size: 16px;
+    -fx-text-fill: #7f8c8d;
+}
+
+.button-box {
+    -fx-spacing: 10px;
+    -fx-alignment: center;
+}
+
+/* Button styling */
+.button {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 20px;
+    -fx-background-radius: 5px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 0, 2);
+}
+
+.button:hover {
+    -fx-background-color: #2980b9;
+    -fx-cursor: hand;
+}
+
+.button-back {
+    -fx-background-color: #6b7280;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 20px;
+    -fx-background-radius: 5px;
+}
+
+.button-back:hover {
+    -fx-background-color: #4b5563;
+    -fx-cursor: hand;
+}
+
+.delete-button {
+    -fx-background-color: #6b7280;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 10px 20px;
+    -fx-background-radius: 5px;
+}
+
+.delete-button:hover {
+    -fx-background-color: #4b5563;
+    -fx-cursor: hand;
+}
+
+.modify-button {
+    -fx-background-color: #a7c4bc;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 10px 20px;
+    -fx-background-radius: 5px;
+}
+
+.modify-button:hover {
+    -fx-background-color: #829c94;
+    -fx-cursor: hand;
+}
+
+.share-button {
+    -fx-background-color: #8b9eb7;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 10px 20px;
+    -fx-background-radius: 5px;
+}
+
+.share-button:hover {
+    -fx-background-color: #6a7d96;
+    -fx-cursor: hand;
+}
+
+.like-button {
+    -fx-background-color: #b7d8d4;
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 14px;
+    -fx-padding: 10px 15px;
+    -fx-background-radius: 5px;
+}
+
+.like-button:hover {
+    -fx-background-color: #91b2ad;
+    -fx-cursor: hand;
+}
+
+.dislike-button {
+    -fx-background-color: #e3b5b5;
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 14px;
+    -fx-padding: 10px 15px;
+    -fx-background-radius: 5px;
+}
+
+.dislike-button:hover {
+    -fx-background-color: #c79393;
+    -fx-cursor: hand;
+}
+
+.like-count, .dislike-count {
+    -fx-font-size: 14px;
+    -fx-text-fill: #34495e;
+    -fx-padding: 10px 5px;
+}
+
+/* Search and sort styling */
+.search-field {
+    -fx-font-size: 14px;
+    -fx-padding: 8px;
+    -fx-background-radius: 5px;
+    -fx-border-radius: 5px;
+    -fx-border-color: #e0e0e0;
+    -fx-max-width: 300px;
+}
+
+.search-field:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 2px;
+}
+
+.sort-combo {
+    -fx-font-size: 14px;
+    -fx-padding: 8px;
+    -fx-background-radius: 5px;
+    -fx-border-radius: 5px;
+    -fx-border-color: #e0e0e0;
+    -fx-max-width: 200px;
+}
+
+.sort-combo:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 2px;
+}
+
+.sort-combo .list-cell {
+    -fx-font-size: 14px;
+    -fx-text-fill: #2c3e50;
+}
+
+.sort-combo .list-cell:hover {
+    -fx-background-color: #e6f0fa;
+}
+
+/* EventDetails.fxml specific styles */
+.event-details-container {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #3498db;
+    -fx-border-radius: 8px;
+    -fx-padding: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 8, 0, 0, 3);
+    -fx-min-width: 700px;
+    -fx-max-width: 900px;
+}
+
+.comments-panel {
+    -fx-background-color: #f9f9f9;
+    -fx-border-color: #3498db;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-padding: 20px;
+    -fx-spacing: 15px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 5);
+}
+
+.comments-header {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+    -fx-padding: 5px 0 10px 0;
+    -fx-border-color: transparent transparent #e0e0e0 transparent;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.comments-list {
+    -fx-background-color: white;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 5px;
+    -fx-padding: 5px;
+    -fx-min-height: 200px;
+}
+
+.comments-list .list-cell {
+    -fx-padding: 10px 5px;
+    -fx-background-color: transparent;
+}
+
+.comments-list .list-cell:filled:hover {
+    -fx-background-color: rgba(52, 152, 219, 0.05);
+    -fx-cursor: hand;
+}
+
+/* Styles spécifiques pour les commentaires */
+.comment-cell {
+    -fx-background-color: white;
+    -fx-background-radius: 8px;
+    -fx-border-color: #3498db;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1px;
+    -fx-padding: 15px;
+    -fx-spacing: 8px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 5, 0, 0, 2);
+    -fx-min-width: 300px;
+    -fx-max-width: 800px;
+}
+
+.comment-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+    -fx-padding: 0 0 5px 0;
+}
+
+.comment-content {
+    -fx-font-size: 14px;
+    -fx-text-fill: #34495e;
+    -fx-wrap-text: true;
+    -fx-padding: 8px 0;
+    -fx-border-color: transparent transparent #f0f0f0 transparent;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.comment-date {
+    -fx-font-size: 12px;
+    -fx-text-fill: #3498db;
+    -fx-font-style: italic;
+    -fx-padding: 0 5px;
+}
+
+/* Form styling */
+.label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #2c3e50;
+    -fx-font-weight: 600;
+}
+
+/* Styles pour le formulaire de commentaire */
+.comment-form {
+    -fx-background-color: #f0f7fa;
+    -fx-border-color: #bdc3c7;
+    -fx-border-radius: 8px;
+    -fx-padding: 15px;
+    -fx-spacing: 10px;
+}
+
+.comment-form-header {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+    -fx-padding: 0 0 5px 0;
+    -fx-border-color: transparent transparent #e0e0e0 transparent;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.comment-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #34495e;
+    -fx-font-weight: 600;
+}
+
+.comment-field, .comment-textarea {
+    -fx-background-color: white;
+    -fx-border-color: #bdc3c7;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-font-size: 14px;
+}
+
+.comment-field:focused, .comment-textarea:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 2px;
+}
+
+.comment-button {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 8px 15px;
+    -fx-background-radius: 5px;
+}
+
+.comment-button:hover {
+    -fx-background-color: #2980b9;
+    -fx-cursor: hand;
+}
+
+.emoji-button {
+    -fx-background-color: #f0f0f0;
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 14px;
+    -fx-padding: 5px 10px;
+    -fx-background-radius: 5px;
+}
+
+.emoji-button:hover {
+    -fx-background-color: #e0e0e0;
+    -fx-cursor: hand;
+}
+
+.text-field, .text-area, .date-picker {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #bdc3c7;
+    -fx-border-radius: 5px;
+    -fx-padding: 8px;
+    -fx-font-size: 14px;
+    -fx-background-radius: 5px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 3, 0, 0, 1);
+}
+
+.text-field:focused, .text-area:focused, .date-picker:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(gaussian, #3498db, 5, 0, 0, 1);
+}
+

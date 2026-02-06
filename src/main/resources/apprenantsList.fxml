@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="tn.esprit.controllers.ApprenantsController"
+            prefHeight="600.0" prefWidth="800.0">
+
+    <VBox spacing="10" layoutX="50" layoutY="20">
+        <HBox spacing="10">
+            <Button text="Ajouter" onAction="#handleAjouterApprenant" />
+
+        </HBox>
+
+
+
+
+        <TableView fx:id="apprenantsTable" prefWidth="900" prefHeight="700">
+            <columns>
+                <TableColumn fx:id="colNom" text="Nom" prefWidth="150"/>
+                <TableColumn fx:id="colPrenom" text="Prénom" prefWidth="150"/>
+                <TableColumn fx:id="colEmail" text="Email" prefWidth="200"/>
+                <TableColumn fx:id="colPhone" text="Téléphone" prefWidth="150"/>
+                <TableColumn fx:id="colActions" text="Actions" prefWidth="200"/>
+            </columns>
+        </TableView>
+    </VBox>
+</AnchorPane>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="10" styleClass="commentaire-form-container" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="tn.esprit.controllers.CommentaireController">
+    <Label text="Ajouter un Commentaire" styleClass="header-label"/>
+    <Label text="Titre du Commentaire:" styleClass="label"/>
+    <TextField fx:id="commentTitleField" styleClass="text-field" promptText="Entrez le titre"/>
+    <Label text="Contenu du Commentaire:" styleClass="label"/>
+    <HBox spacing="10">
+        <TextArea fx:id="commentContentArea" styleClass="text-area" promptText="Entrez votre commentaire" prefHeight="100" wrapText="true"/>
+        <Button text="😊" styleClass="button" onAction="#insertEmoji"/>
+    </HBox>
+    <Button text="Ajouter Commentaire" styleClass="button" onAction="#addComment"/>
+</VBox>

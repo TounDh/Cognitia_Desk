@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="tn.esprit.controllers.AjoutReponseController"
+      prefWidth="800" prefHeight="600"
+      spacing="20" alignment="CENTER"
+      stylesheets="@/style.css"
+      styleClass="form-container">
+
+    <Button text="⬅ Retour à la liste des réponses" onAction="#retourListeReponses" style="-fx-background-color: transparent; -fx-text-fill: #333; -fx-font-weight: bold; -fx-underline: true; -fx-padding: 0 0 10 0;"/>
+
+    <Label text="➕ Ajouter une Réponse" styleClass="title-label"/>
+
+    <VBox spacing="10" maxWidth="400" styleClass="form-box">
+        <Label text="Contenu de la réponse :" styleClass="form-label"/>
+        <TextField fx:id="contenuField" promptText="Saisir la réponse" styleClass="form-input"/>
+
+        <CheckBox fx:id="estCorrecteCheck" text="Est correcte ?" styleClass="checkbox"/>
+
+        <Button text="✅ Ajouter" onAction="#ajouterReponse" styleClass="button-submit"/>
+    </VBox>
+
+</VBox>
